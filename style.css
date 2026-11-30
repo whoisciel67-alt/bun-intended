@@ -396,3 +396,44 @@ button {
 }
 
 /*inventory*/
+
+.inventory-card {
+    background:
+        url("assets/ui/inventory-frame.png") center / 100% 100% no-repeat,
+        var(--cream);
+    width: min(560px, 100%);
+}
+
+.full-inventory {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.inventory-product {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px;
+  background: rgba(245, 233, 217, .9);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+}
+
+.inventory-product img {
+  width: 45px; 
+  height: 45px;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.inventory-product div {
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+}
+
+.inventory-product strong {
+  font-size: 14px;
+}
