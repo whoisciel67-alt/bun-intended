@@ -308,3 +308,89 @@ button {
 }
 
 /*modals*/
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 18px;
+  background: rgba(48, 34, 26, .65);
+}
+
+.modal-card {
+  position: relative;
+  width: min(480px, 100%);
+  padding: 35px 30px;
+
+  background:
+      url("assets/ui/dialogue-box.png") center / 100% 100% no-repeat,
+      var(--cream);
+
+  min-height: 260px;
+  filter: drop-shadow(0 8px 15px rgba(0,0,0,.2));
+}
+
+.modal-card h2 {
+  margin: 8px 0 18px;
+  font-size: 23px;
+  color: var(--brown);
+}
+
+.modal-subtitle {
+  margin: 0;
+  color: #9c7760;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.modal-content {
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.close-button {
+  position: absolute;
+  top: 12px;
+  right: 17px;
+  background: transparent;
+  border: none;
+  color: var(--brown);
+  font-size: 25px;
+}
+
+.modal-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.vertical-buttons {
+  flex-direction: column;
+}
+
+.action-button {
+  padding: 11px 18px;
+  border: 2px solid #785440;
+  border-radius: 4px;
+  background: var(--pink);
+  color: white;
+  font-weight: 800;
+}
+
+.secondary-action {
+  background: var(--sage);
+  border-color: #617257;
+}
+
+.text-button {
+  padding 10px;
+  border: none;
+  background: transparent;
+  color: var(--brown);
+  font-weight: 800;
+}
