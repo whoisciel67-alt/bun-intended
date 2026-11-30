@@ -437,3 +437,42 @@ button {
 .inventory-product strong {
   font-size: 14px;
 }
+
+/*help*/
+
+.help-content {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.help-note {
+  margin-top: 20px;
+  padding: 12px;
+  background: #f3e3cf;
+  border-radius: 5px;
+}
+
+/*responsive*/
+@media (max-width: 700px) {
+  .game-container {
+    width: 100%;
+    margin: 0;
+    border-radius: 0;
+  }
+
+  .game-interface {
+    grid-template-columns: 1fr;
+  }
+
+  .game-header {
+    flex-wrap: wrap;
+  }
+
+  .full-inventory {
+    grid-template-columns: 1fr;
+  }
+
+  .title-screen {
+    min-height: 620px;
+  }
+}
