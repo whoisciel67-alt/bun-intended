@@ -388,9 +388,11 @@ button {
 }
 
 .text-button {
-  padding 10px;
+  padding: 10px;
   border: none;
   background: transparent;
   color: var(--brown);
   font-weight: 800;
 }
+
+/*inventory*/
